@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|c:\\users\\razvan\\source\\repos\\scraperfinal\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|c:\\users\\razvan\\source\\repos\\scraperfinal\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|c:\\users\\razvan\\source\\repos\\scraperfinal\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB47593-9B9D-4827-A783-062399EB3409}|ScraperFinal.csproj|solutionrelative:signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAwwFUAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:00:37.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form2.cs [Design]",
+              "RelativeToolTip": "Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:39:22.303Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form3.cs*",
+              "RelativeToolTip": "Form3.cs*",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAqwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:24:57.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SignUpForm.cs",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "SignUpForm.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\SignUpForm.cs",
+              "RelativeToolTip": "SignUpForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAGAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:26:10.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form3.cs [Design]*",
+              "RelativeToolTip": "Form3.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:24:38.41Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T09:33:59.893Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAAAEYBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T09:35:50.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T09:39:33.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form4.cs",
+              "RelativeDocumentMoniker": "Form4.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form4.cs",
+              "RelativeToolTip": "Form4.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAADwvzgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:31:16.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form4.cs",
+              "RelativeDocumentMoniker": "Form4.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\Form4.cs [Design]",
+              "RelativeToolTip": "Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T05:20:33.381Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SignUpForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "SignUpForm.cs",
+              "ToolTip": "C:\\Users\\Razvan\\source\\repos\\ScraperFinal\\SignUpForm.cs [Design]",
+              "RelativeToolTip": "SignUpForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T10:23:00.726Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
