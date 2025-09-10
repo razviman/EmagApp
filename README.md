@@ -11,7 +11,7 @@ Componenta **ScraperFinal** reprezintă versiunea finală (sau într-o fază ava
 ##  Tehnologii & Cerințe
 - **Limbaj:** C#, .NET Framework (WinForms)  
 - **IDE recomandat:** Visual Studio 2017/2019/2022  
-- **Dependințe posibile:** biblioteci de HTTP (HttpClient, HtmlAgilityPack etc.), setate în proiect  
+- **Dependențe:** biblioteci de HTTP (HttpClient, Selenium etc.), setate în proiect  
 - Conexiune la internet (dacă scraping-ul accesează site-ul eMag în timp real)
 
 ##  Instalare & utilizare
